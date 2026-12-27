@@ -1,0 +1,28 @@
+# Python and notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Local environments
+.venv/
+venv/
+env/
+# Secrets: never commit keys or tokens
+.env
+.streamlit/secrets.toml
+dashboard/.env
+dashboard/.streamlit/secrets.toml
+*secret*
+!.env.example
+# Downloaded wallet histories and run folders of the notebooks
+Implementation/
+run_*/
+histories/
+*.json.gz
+backup_run.zip
+dashboard_results.zip
+# Local monitor database
+dashboard/data/monitor.db*
+data/monitor.db*
+# OS files
+.DS_Store
+Thumbs.db
