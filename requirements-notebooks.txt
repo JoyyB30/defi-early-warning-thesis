@@ -1,0 +1,9 @@
+# Packages used by the notebooks outside Google Colab (Colab provides them).
+# Versions were not recorded in the Colab runs, so they are not fixed here.
+numpy
+pandas
+requests
+torch
+scikit-learn
+joblib
+matplotlib

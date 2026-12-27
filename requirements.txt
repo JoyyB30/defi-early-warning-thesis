@@ -1,0 +1,9 @@
+# Dependencies of the hosted copy on Streamlit Community Cloud (same as dashboard/requirements.txt).
+streamlit>=1.50
+pandas
+numpy
+altair
+requests
+scipy
+websockets>=12
+segno
